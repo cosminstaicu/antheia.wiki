@@ -8,4 +8,4 @@ Check the PHP source code for the page on [Antheia repository](https://github.co
 
 ***
 
-The first page in the example folder just creates a layout with 3 panels and some text inside them, just to get a glimpse of the library. Each feature inside the file will be explained in the next pages.
+The first page in the example folder only creates a layout with 3 panels and some text inside them, just to get a glimpse of the library. Each feature inside the file will be explained in the next pages.
