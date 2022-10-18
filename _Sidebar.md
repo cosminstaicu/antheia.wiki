@@ -4,6 +4,8 @@
 
 [[Install|Installing]]
 
+[[Cache folder|Cache folder]]
+
 Example folder ([antheia.voipit.ro](https://antheia.voipit.ro))
 
 * [[Utils folder|Example: utils folder]]
