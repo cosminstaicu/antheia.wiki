@@ -1,4 +1,4 @@
-# Search start example page
+# Search result example page
 
 See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/search/results.php)
 
