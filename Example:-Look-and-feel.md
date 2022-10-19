@@ -1,10 +1,10 @@
 # Look and feel example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/01_lookAndFeel/).
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/lookAndFeel/).
 
 ![Look and feel](https://user-images.githubusercontent.com/25685804/196057154-99ee5202-cbe6-4e25-9c75-d3ddf9a537c3.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/01_lookAndFeel/index.php).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/lookAndFeel/index.php).
 
 ***
 
