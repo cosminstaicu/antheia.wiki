@@ -1,10 +1,10 @@
 # Search start example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/05_search/results.php)
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/search/results.php)
 
 ![05b](https://user-images.githubusercontent.com/25685804/196236945-5327bc77-780a-4495-b50b-ed9a1d908352.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/05_search/results.php).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/search/results.php).
 
 ***
 
