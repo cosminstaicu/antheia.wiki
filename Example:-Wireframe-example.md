@@ -1,10 +1,10 @@
 # Wireframe example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/02_wireframe/)
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/wireframe/)
 
 ![Wireframe example](https://user-images.githubusercontent.com/25685804/196057308-baefe821-3b19-4a8e-a340-f4982fb9a8fa.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/02_wireframe/index.php).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/wireframe/index.php).
 
 ***
 
