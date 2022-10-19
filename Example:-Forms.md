@@ -1,16 +1,16 @@
 # Forms example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/04_forms/)
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/forms/)
 
 ![Forms](https://user-images.githubusercontent.com/25685804/196235555-23e4ae99-2f60-4a7e-ab55-458091e41f89.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/04_forms/index.php).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/forms/index.php).
 
 The example uses 3 additional files:
 
-* [dragDropUpload.php](https://github.com/cosminstaicu/antheia/blob/main/examples/04_forms/dragDropUpload.php) used for the drag and drop file upload example;
-* [query.php](https://github.com/cosminstaicu/antheia/blob/main/examples/04_forms/query.php) used for the search input processing;
-* [script.js](https://github.com/cosminstaicu/antheia/blob/main/examples/04_forms/script.js) that manages the number input validation and the file drop upload process.
+* [dragDropUpload.php](https://github.com/cosminstaicu/antheia/blob/main/examples/forms/dragDropUpload.php) used for the drag and drop file upload example;
+* [query.php](https://github.com/cosminstaicu/antheia/blob/main/examples/forms/query.php) used for the search input processing;
+* [script.js](https://github.com/cosminstaicu/antheia/blob/main/examples/forms/script.js) that manages the number input validation and the file drop upload process.
 
 ***
 
