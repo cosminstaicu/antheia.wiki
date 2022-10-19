@@ -1,10 +1,10 @@
 # Confirm messages example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/06_confirmation/)
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/confirmation/)
 
 ![182013238-2aeb7c24-20e6-4268-829d-b513f44b47b0](https://user-images.githubusercontent.com/25685804/196239730-f89f3881-9eaa-409a-a350-8bb501eb37de.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/06_confirmation/index.php). This example also uses a JavaScript file, named [scripts.js](https://github.com/cosminstaicu/antheia/blob/main/examples/06_confirmation/script.js).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/confirmation/index.php). This example also uses a JavaScript file, named [scripts.js](https://github.com/cosminstaicu/antheia/blob/main/examples/confirmation/script.js).
 
 ***
 
