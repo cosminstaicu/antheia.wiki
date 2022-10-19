@@ -1,10 +1,10 @@
 # Loading animation example page
 
-See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/07_loadingAnimation/)
+See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/loadingAnimation/)
 
 ![Loading page](https://user-images.githubusercontent.com/25685804/196240436-5811447f-3796-4554-8451-e77c77ae7b6d.png)
 
-Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/07_loadingAnimation/index.php). This example also uses a JavaScript file, named [scripts.js](https://github.com/cosminstaicu/antheia/blob/main/examples/07_loadingAnimation/script.js).
+Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/loadingAnimation/index.php). This example also uses a JavaScript file, named [scripts.js](https://github.com/cosminstaicu/antheia/blob/main/examples/loadingAnimation/script.js).
 
 ***
 
