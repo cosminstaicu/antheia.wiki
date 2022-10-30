@@ -15,4 +15,4 @@ Almost every information displayed to the user is placed inside a panel. You can
 * Panels for form elements, with input labels, responsive label positioning etc. (`PanelInput` class);
 * Panels for file browsing, with custom icons, automatically generated based on the file extension (`PanelFileBrowser` class).
 
-Keep in mind that all special panels are just classed that are extending the default class. So, you can add almost anything inside a panel, even regular html code.
+Keep in mind that all special panels are just classes that are extending the default class. So, you can add almost anything inside a panel, even regular html code.
