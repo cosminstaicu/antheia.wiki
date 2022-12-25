@@ -6,7 +6,9 @@
 
 [[Cache folder|Cache folder]]
 
-Example folder ([antheia.voipit.ro](https://antheia.voipit.ro))
+<details>
+
+<summary>Example folder</summary>
 
 * [[Utils folder|Example: utils folder]]
 * [[Page 1: Look and feel|Example: Look and feel]]
@@ -21,5 +23,6 @@ Example folder ([antheia.voipit.ro](https://antheia.voipit.ro))
 * [[Page 9: Tabs|Example: Tabs]]
 * [[Page 10: Modals|Example: Modals]]
 * [[Page 11: Themes|Example: Themes]]
+</details>
 
 [[Credits|Credits]]
