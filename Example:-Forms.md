@@ -2,7 +2,7 @@
 
 See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/forms/)
 
-![Forms](https://user-images.githubusercontent.com/25685804/196235555-23e4ae99-2f60-4a7e-ab55-458091e41f89.png)
+![Forms](https://github.com/cosminstaicu/antheia/assets/25685804/ee48d5fa-f20b-4310-8089-161faf5c7eee)
 
 Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/forms/index.php).
 
