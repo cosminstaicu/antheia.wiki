@@ -18,7 +18,7 @@
 * [[Page 5: Tables|Example: Tables]]
 * [[Page 6a: Search start|Example: Search start]]
 * [[Page 6b: Search result|Example: Search result]]
-* [[Page 7: Message page|Example: Message page]]
+* [[Page 7: Message page|Example: Message]]
 * [[Page 8: Confirm messages|Example: Confirm messages]]
 * [[Page 9: Loading animation|Example: Loading animation]]
 * [[Page 10: Tabs|Example: Tabs]]
