@@ -2,7 +2,7 @@
 
 See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/panels/)
 
-![Panels](https://user-images.githubusercontent.com/25685804/196057403-61b50352-05dc-413d-80cb-7c5cd6435d37.png)
+![Panels](https://github.com/cosminstaicu/antheia/assets/25685804/bdada296-7dc4-4e85-94c1-b64a4cbf4f56)
 
 Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/panels/index.php). This example also uses a JavaScript file, named [scripts.js](https://github.com/cosminstaicu/antheia/blob/main/examples/panels/script.js).
 
