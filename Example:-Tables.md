@@ -2,7 +2,7 @@
 
 See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/tables/)
 
-![Tables](https://user-images.githubusercontent.com/25685804/196896824-70437a5f-2a2d-4998-9a06-ac32e3c2f590.png)
+![Tables](https://github.com/cosminstaicu/antheia/assets/25685804/903b7fa8-444a-4075-894e-d19463987430)
 
 Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/tables/index.php).
 
