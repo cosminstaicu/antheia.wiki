@@ -2,7 +2,7 @@
 
 See the page live on [antheia.voipit.ro](https://antheia.voipit.ro/vendor/antheia/antheia/examples/lookAndFeel/).
 
-![Look and feel](https://user-images.githubusercontent.com/25685804/196057154-99ee5202-cbe6-4e25-9c75-d3ddf9a537c3.png)
+![Look and Feel](https://github.com/cosminstaicu/antheia/assets/25685804/7de88d8f-60a7-49db-9155-fda57b7f0f69)
 
 Check the PHP source code for the page on [Antheia repository](https://github.com/cosminstaicu/antheia/blob/main/examples/lookAndFeel/index.php).
 
