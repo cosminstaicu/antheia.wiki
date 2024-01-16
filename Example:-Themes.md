@@ -12,6 +12,7 @@ There are several themes predefined inside the library:
 * [default](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/default.php) (as the name says... the default one);
 * [Dark aesthetics](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/darkAesthetics.php) (dark theme);
 * [Dusk](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/dusk.php);
+* [The Raven](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/theRaven.php) (B&W theme);
 * [Retro Orange Gray](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/retroOrangeGray.php) (used by the example pages);
 * [Soft Warm](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/softWarm.php);
 * [Warm Rustic](https://antheia.voipit.ro/vendor/antheia/antheia/examples/themes/warmRustic.php).
