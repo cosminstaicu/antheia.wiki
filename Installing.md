@@ -1,5 +1,7 @@
 # Installation procedure for Antheia
 
+Antheia requires 2 php extensions that, in most cases, are not installed by default: `gd` and `zip`. Make sure that these extensions are installed and enabled.
+
 Use [composer](https://getcomposer.org) to install Antheia into your project:
 
 ```sh
